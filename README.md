@@ -16,7 +16,7 @@ Or grab it from the [Releases](https://github.com/azaan-ship-it/SpaceGuessr-Down
 
 ## Features
 
-- **Daily**: a new set of photos every day
+- **Daily Challenge**: the same 5 photos for everyone today
 - **Duels**: 1v1 live, same photo, the better guess deals damage (quick match or a room code)
 - **Survival**: 3 lives, how long can you last?
 - **Zoom-in**: start zoomed in 6x, guess early for up to double points
